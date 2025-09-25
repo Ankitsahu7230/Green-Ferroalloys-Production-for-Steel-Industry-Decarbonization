@@ -1,0 +1,2 @@
+# Green-Ferroalloys-Production-for-Steel-Industry-Decarbonization
+Green Ferroalloys Production for Steel Industry Decarbonization," focuses on developing cleaner methods for creating ferroalloys, which are crucial for steel production. The current method, using a Submerged Arc Furnace (SAF), is highly energy-intensive and relies on carbon-based reductants, leading to significant    CO  2 ​   emissions.
